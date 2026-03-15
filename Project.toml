@@ -1,0 +1,10 @@
+name = "ConvolutionalInterleaver"
+uuid = "b922d12d-fb67-4168-9fc5-24fe87637335"
+version = "0.1.0"
+authors = ["rafael <raf2003@bk.ru>"]
+
+[deps]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[compat]
+Test = "1.11.0"
